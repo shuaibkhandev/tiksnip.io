@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tiksnip.io — Coming Soon</title>
+    <meta name="description" content="tiksnip.io — Fast, free TikTok video downloader. We’re launching soon. Stay tuned!" />
+    <meta name="robots" content="noindex, nofollow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="tiksnip.io — Coming Soon" />
+    <meta property="og:description" content="Fast, free TikTok video downloader. Launching soon." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tiksnip.io/" />
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+      :root{
+        --bg-1:#0f1226;  /* deep navy */
+        --bg-2:#1b1f4a;  /* indigo */
+        --ac:#7c5cff;   /* accent violet */
+        --fg:#e8e9ff;   /* near-white */
+        --muted:#b7b9d9;
+        --card:#131737cc;
+        --shadow:0 10px 30px rgba(0,0,0,.35);
+        --radius:22px;
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{
+        margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--fg);
+        background: radial-gradient(1200px 800px at 80% -10%, rgba(124,92,255,.15), transparent 60%),
+                    radial-gradient(1000px 600px at -10% 90%, rgba(92,225,230,.12), transparent 60%),
+                    linear-gradient(160deg, var(--bg-1), var(--bg-2));
+        display:grid; place-items:center; padding:28px;
+      }
+      .wrap{
+        width:min(820px, 100%);
+      }
+      .card{
+        background:var(--card); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border:1px solid rgba(255,255,255,.08);
+        border-radius:var(--radius); box-shadow:var(--shadow);
+        padding:34px; text-align:center;
+      }
+      .logo{
+        display:inline-flex; align-items:center; gap:12px; margin-bottom:14px;
+      }
+      .badge{ font-weight:600; color:#9ce1ff; background:rgba(156,225,255,.12); border:1px solid rgba(156,225,255,.25); padding:6px 10px; border-radius:999px; font-size:12px; letter-spacing:.4px; text-transform:uppercase; }
+    
+
+      p.lead{ color:var(--muted); font-size:clamp(14px, 2.2vw, 18px); margin:0 0 18px }
+
+      .cta{
+        display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:22px 0 6px;
+      }
+      .btn{
+        border:none; padding:12px 16px; border-radius:14px; font-weight:600; cursor:pointer; transition:transform .12s ease, box-shadow .12s ease, background .2s ease;
+      }
+      .btn-primary{ background:var(--ac); color:white; box-shadow:0 10px 24px rgba(124,92,255,.35); }
+      .btn-primary:hover{ transform:translateY(-1px); box-shadow:0 12px 30px rgba(124,92,255,.45); }
+      .btn-ghost{ background:transparent; color:var(--fg); border:1px solid rgba(255,255,255,.15) }
+
+      .email{
+        display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:16px;
+      }
+      input[type=email]{
+        width:min(360px, 86vw); padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.15);
+        background:rgba(255,255,255,.06); color:var(--fg); outline:none;
+      }
+      input::placeholder{ color:#9aa0c3 }
+
+      .countdown{ display:flex; justify-content:center; gap:14px; margin:18px 0 4px; }
+      .tile{ background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:16px; padding:14px 16px; min-width:86px; }
+      .num{ font-size:26px; font-weight:800; letter-spacing:.5px }
+      .lbl{ font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px }
+
+      .social{ display:flex; justify-content:center; gap:14px; margin-top:18px }
+      .social a{ color:var(--muted); text-decoration:none; border:1px solid rgba(255,255,255,.12); padding:10px 12px; border-radius:12px; backdrop-filter: blur(4px); }
+      .social a:hover{ color:var(--fg); border-color:rgba(255,255,255,.3) }
+
+      footer{ margin-top:18px; text-align:center; color:#9aa0c3; font-size:13px }
+      footer a{ color:#bfc3ff; text-decoration:none }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="card">
+        <div class="logo" s>
+          <span class="mark" aria-hidden="true">
+        <img style="width: 40px; border-radius: 50%;" src="./main-logo.png" alt="logo">
+          </span>
+          <span class="badge">tiksnip.io</span>
+        </div>
+
+        <h1 class="" style="margin-bottom: 20px;">We’re launching soon</h1>
+        <p class="lead">Fast, free TikTok video downloads with clean links and HD where available. Be first to try it.</p>
+
+    
+    
+
+    
+
+        <footer>
+          © <span id="year"></span> tiksnip.io. All rights reserved. • shaban.khilji@gmail.com
+        </footer>
+      </div>
+    </main>
+
+
+  </body>
+</html>
